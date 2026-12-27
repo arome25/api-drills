@@ -39,7 +39,9 @@ public class BookController {
     }
 
     @PostMapping("")
-    public ResponseEntity<Book> createBook(@RequestBody Book book) throws URISyntaxException {
+    public ResponseEntity<Book> createBook(@RequestBody CreateBookRequest bookDTO) throws URISyntaxException {
+        UUID id = UUID.randomUUID();
+        Book book = new Book(id, bookDTO.title(), bookDTO.author());
         URI location = new URI("/api/v1/books/" + book.id());
         this.bookRepository.addBook(book);
         return ResponseEntity.created(location).body(book);
