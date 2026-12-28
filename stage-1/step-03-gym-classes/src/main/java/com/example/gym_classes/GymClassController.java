@@ -1,14 +1,13 @@
 package com.example.gym_classes;
 
-import com.example.gym_classes.dataModel.GymClassCreationDTO;
-import com.example.gym_classes.dataModel.GymClassDTO;
+import com.example.gym_classes.dto.GymClassCreationDTO;
+import com.example.gym_classes.dto.GymClassDTO;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
 
 import java.net.URI;
 import java.net.URISyntaxException;
 import java.util.List;
-import java.util.Optional;
 import java.util.UUID;
 
 @RestController
@@ -22,8 +21,11 @@ public class GymClassController {
 
     @GetMapping("/{id}")
     public ResponseEntity<GymClassDTO> getGymClassById(@PathVariable UUID id) {
-        Optional<GymClassDTO> optionalGymClassDTO = this.gymClassService.getGymClassById(id);
-        return optionalGymClassDTO.map(ResponseEntity::ok).orElse(ResponseEntity.notFound().build());
+        GymClassDTO gymClassDTO = this.gymClassService.getGymClassById(id);
+        if (gymClassDTO == null) {
+            return ResponseEntity.notFound().build();
+        }
+        return ResponseEntity.ok(gymClassDTO);
     }
 
     @GetMapping("")

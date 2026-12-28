@@ -1,4 +1,4 @@
-package com.example.gym_classes.dataModel;
+package com.example.gym_classes.dto;
 
 import java.util.UUID;
 

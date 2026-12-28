@@ -1,4 +1,4 @@
-package com.example.gym_classes.dataModel;
+package com.example.gym_classes.model;
 
 import java.time.Instant;
 import java.util.UUID;

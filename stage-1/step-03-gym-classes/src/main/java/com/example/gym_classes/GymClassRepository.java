@@ -1,32 +1,33 @@
 package com.example.gym_classes;
 
-import com.example.gym_classes.dataModel.GymClass;
-import com.example.gym_classes.dataModel.GymClassCreationDTO;
-import com.example.gym_classes.dataModel.GymClassDTO;
-import com.example.gym_classes.utils.DtoMapper;
+import com.example.gym_classes.model.GymClass;
+import com.example.gym_classes.dto.GymClassCreationDTO;
+import com.example.gym_classes.mapper.DtoMapper;
 import org.springframework.stereotype.Repository;
 
+import java.time.Instant;
 import java.util.*;
 
 @Repository
 public class GymClassRepository {
     private final Map<UUID, GymClass> map = new HashMap<>();
 
-    public Optional<GymClassDTO> getGymClassById(UUID id) {
+    public Optional<GymClass> getGymClassById(UUID id) {
         GymClass gymClass = map.get(id);
-        return Optional.ofNullable(DtoMapper.toGymClassDto(gymClass));
+        return Optional.ofNullable(gymClass);
     }
 
-    public List<GymClassDTO> getAllGymClasses() {
+    public List<GymClass> getAllGymClasses() {
         return map.values()
                 .stream()
-                .map(DtoMapper::toGymClassDto)
                 .toList();
     }
 
-    public GymClassDTO createGymClass(GymClassCreationDTO gymClassCreationDTO) {
-        GymClass gymClass = DtoMapper.toGymClass(gymClassCreationDTO);
-        map.put(gymClass.id(), gymClass);
-        return DtoMapper.toGymClassDto(gymClass);
+    public GymClass createGymClass(GymClassCreationDTO gymClassCreationDTO) {
+        UUID id = UUID.randomUUID();
+        Instant createdAt = Instant.now();
+        GymClass gymClass = DtoMapper.toGymClass(gymClassCreationDTO, id, createdAt);
+        map.put(id, gymClass);
+        return gymClass;
     }
 }

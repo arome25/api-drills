@@ -1,7 +1,9 @@
 package com.example.gym_classes;
 
-import com.example.gym_classes.dataModel.GymClassCreationDTO;
-import com.example.gym_classes.dataModel.GymClassDTO;
+import com.example.gym_classes.dto.GymClassCreationDTO;
+import com.example.gym_classes.dto.GymClassDTO;
+import com.example.gym_classes.mapper.DtoMapper;
+import com.example.gym_classes.model.GymClass;
 import org.springframework.stereotype.Service;
 
 import java.util.List;
@@ -16,15 +18,25 @@ public class GymClassService {
         this.gymClassRepository = gymClassRepository;
     }
 
-    public Optional<GymClassDTO> getGymClassById(UUID id) {
-        return this.gymClassRepository.getGymClassById(id);
+    public GymClassDTO getGymClassById(UUID id) {
+        Optional<GymClass> optionalGymClass = this.gymClassRepository.getGymClassById(id);
+        GymClass gymClass;
+        if (optionalGymClass.isPresent()) {
+            gymClass = optionalGymClass.get();
+            return DtoMapper.toGymClassDto(gymClass);
+        }
+        return null;
     }
 
     public List<GymClassDTO> getAllGymClasses() {
-        return this.gymClassRepository.getAllGymClasses();
+        List<GymClass> gymClassList = this.gymClassRepository.getAllGymClasses();
+        return gymClassList.stream()
+                .map(DtoMapper::toGymClassDto)
+                .toList();
     }
 
     public GymClassDTO createGymClass(GymClassCreationDTO gymClassCreationDTO) {
-        return this.gymClassRepository.createGymClass(gymClassCreationDTO);
+        GymClass gymClass = this.gymClassRepository.createGymClass(gymClassCreationDTO);
+        return DtoMapper.toGymClassDto(gymClass);
     }
 }
