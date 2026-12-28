@@ -6,6 +6,7 @@ import com.example.gym_classes.mapper.DtoMapper;
 import com.example.gym_classes.model.GymClass;
 import org.springframework.stereotype.Service;
 
+import java.time.Instant;
 import java.util.List;
 import java.util.Optional;
 import java.util.UUID;
@@ -36,7 +37,10 @@ public class GymClassService {
     }
 
     public GymClassDTO createGymClass(GymClassCreationDTO gymClassCreationDTO) {
-        GymClass gymClass = this.gymClassRepository.createGymClass(gymClassCreationDTO);
+        UUID id = UUID.randomUUID();
+        Instant createdAt = Instant.now();
+        GymClass gymClass = DtoMapper.toGymClass(gymClassCreationDTO, id, createdAt);
+        this.gymClassRepository.createGymClass(gymClass);
         return DtoMapper.toGymClassDto(gymClass);
     }
 }
