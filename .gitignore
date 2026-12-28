@@ -1,6 +1,6 @@
 HELP.md
 target/
-.mvn/wrapper/maven-wrapper.jar
+/stage-*/step-*/.mvn/wrapper/maven-wrapper.jar
 !**/src/main/**/target/
 !**/src/test/**/target/
 
@@ -20,14 +20,17 @@ target/
 *.ipr
 
 ### NetBeans ###
-/nbproject/private/
-/nbbuild/
-/dist/
-/nbdist/
-/.nb-gradle/
+/stage-*/step-*/nbproject/private/
+/stage-*/step-*/nbbuild/
+/stage-*/step-*/dist/
+/stage-*/step-*/nbdist/
+/stage-*/step-*/.nb-gradle/
 build/
 !**/src/main/**/build/
 !**/src/test/**/build/
 
 ### VS Code ###
 .vscode/
+
+### Claude Code ###
+.mcp.json
