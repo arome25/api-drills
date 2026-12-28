@@ -27,12 +27,7 @@ public class MovieService {
     }
 
     public Optional<MovieDto> getMovie(UUID id) {
-        Optional<Movie> movie = movieRepository.findById(id);
-        MovieDto movieDto = null;
-        if (movie.isPresent()) {
-            movieDto = DtoMapper.toDto(movie.get());
-        }
-        return Optional.ofNullable(movieDto);
+        return movieRepository.findById(id).map(DtoMapper::toDto);
     }
 
     public MovieDto saveMovie(MovieCreationDto movieCreationDto) {
@@ -41,6 +36,6 @@ public class MovieService {
         Movie movie = DtoMapper.toMovie(movieCreationDto, id, createdAt);
         this.movieRepository.saveMovie(movie);
 
-        return new MovieDto(movie.id(), movie.title(), movie.director(), movie.releaseYear(), movie.durationMinutes());
+        return DtoMapper.toDto(movie);
     }
 }
