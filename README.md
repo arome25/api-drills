@@ -6,11 +6,16 @@ Each drill is a small, self-contained Maven project. Drills are numbered as step
 
 ## Drills
 
-| Step | Project | Topic | Base path | Operations | Notes |
-|---|---|---|---|---|---|
-| 1 | [Books](stage-1/step-01-books) | Requests, responses and controllers | `/api/v1/books` | List, get by ID, create | [Homework](stage-1/step-01-books/docs/lecture-and-homework.pdf), [worksheet](stage-1/step-01-books/docs/daily-worksheet.pdf) |
-| 2 | [Pets](stage-1/step-02-pets) | Services and dependency injection | `/api/v1/pets` | List, get by ID, create | [Homework](stage-1/step-02-pets/docs/lecture-and-homework.pdf), [worksheet](stage-1/step-02-pets/docs/daily-worksheet.pdf) |
-| 3 | [Gym classes](stage-1/step-03-gym-classes) | Request and response objects (DTOs) | `/api/v1/classes` | List, get by ID, create | [Homework](stage-1/step-03-gym-classes/docs/lecture-and-homework.pdf), [worksheet](stage-1/step-03-gym-classes/docs/daily-worksheet.pdf) |
+Each step has its own README covering what it was meant to teach, what was built and what to revisit.
+
+| Step | Project | Topic | New in this step | Base path |
+|---|---|---|---|---|
+| 1 | [Books](stage-1/step-01-books/README.md) | Requests, responses and controllers | Controller, repository, `201` and `404` | `/api/v1/books` |
+| 2 | [Pets](stage-1/step-02-pets/README.md) | Services and dependency injection | Service layer, constructor injection | `/api/v1/pets` |
+| 3 | [Gym classes](stage-1/step-03-gym-classes/README.md) | Request and response objects (DTOs) | Separate request, response and model types | `/api/v1/classes` |
+| 4 | [Movies](stage-1/step-04-validation/README.md) | Validation | Bean Validation, `400` on bad input | `/api/v1/movies` |
+
+Every API can list, get by ID and create. Data is held in memory and is lost on restart.
 
 ## Learning plan
 
@@ -30,7 +35,7 @@ Each step follows the same loop: lecture, short design sketch, build by hand, re
 
 ## Running a drill
 
-Requires JDK 21 or later.
+Requires JDK 21 or later. Each API starts on port 8080, so run one at a time.
 
 ```bash
 cd stage-1/step-01-books
@@ -42,7 +47,7 @@ cd stage-1/step-01-books
 
 ```
 stage-N/
-└── step-NN-name/    one Maven project per drill
+└── step-NN-name/    one Maven project per drill, with its README
     └── docs/        completed lecture, homework and worksheet scans
 templates/           blank sheets and the learning plan
 ```
@@ -51,12 +56,14 @@ Git settings for all drills are in the root `.gitignore` and `.gitattributes`.
 
 ## Templates
 
+The [templates README](templates/README.md) has clickable lecture links.
+
 - [Start Here](templates/Start%20Here.pdf): what to print and the daily routine
 - [API Learning Plan](templates/API%20Learning%20Plan.pdf)
 - [Daily API Worksheet](templates/Daily%20API%20Worksheet.pdf)
 - [Design Question Worksheet](templates/Design%20Question%20Worksheet.pdf)
 - [Weekly Review](templates/Weekly%20Review.pdf)
 - [Coding Problem Log](templates/Coding%20Problem%20Log.pdf)
-- Lecture and homework: [Step 1](templates/Step%201%20Lecture%20and%20Homework.pdf), [Step 2](templates/Step%202%20Lecture%20and%20Homework.pdf), [Step 3](templates/Step%203%20Lecture%20and%20Homework.pdf)
+- Lecture and homework: [Step 1](templates/Step%201%20Lecture%20and%20Homework.pdf), [Step 2](templates/Step%202%20Lecture%20and%20Homework.pdf), [Step 3](templates/Step%203%20Lecture%20and%20Homework.pdf), [Step 4](templates/Step%204%20Lecture%20and%20Homework.pdf)
 
-Each step was originally its own repository. Their commit histories were merged into this one.
+Steps 1–3 were originally separate repositories. Their commit histories were merged into this one.
