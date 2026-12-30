@@ -14,6 +14,7 @@ Each step has its own README covering what it was meant to teach, what was built
 | 2 | [Pets](stage-1/step-02-pets/README.md) | Services and dependency injection | Service layer, constructor injection | `/api/v1/pets` |
 | 3 | [Gym classes](stage-1/step-03-gym-classes/README.md) | Request and response objects (DTOs) | Separate request, response and model types | `/api/v1/classes` |
 | 4 | [Movies](stage-1/step-04-validation/README.md) | Validation | Bean Validation, `400` on bad input | `/api/v1/movies` |
+| 5 | [Events](stage-1/step-05-error-handling/README.md) | Error handling | Problem details, one exception handler | `/api/v1/events` |
 
 Every API can list, get by ID and create. Data is held in memory and is lost on restart.
 
@@ -23,13 +24,14 @@ The goals, in order, are backend development (starting with API creation and des
 
 | Stage | Focus | Steps |
 |---|---|---|
-| 1 | How an API works | 1–11 |
-| 2 | API design and databases | 12–17 |
-| 3 | Making it trustworthy | 18–22 |
-| 4 | Cloud (AWS) | 23–27 |
-| 5 | Proof: a deployed full stack project | 28–30 |
-| 6 | System design | 31–34 |
-| 7 | Applying (optional) | 35–37 |
+| 1 | How an API works | 1–12 |
+| 2 | Testing, API design and databases | 13–20 |
+| 3 | Making it trustworthy | 21–26 |
+| 4 | Beyond request and response | 27–28 |
+| 5 | Cloud (AWS) | 29–34 |
+| 6 | Proof: a deployed full stack project | 35–37 |
+| 7 | System design | 38–42 |
+| 8 | Applying (optional) | 43–45 |
 
 Each step follows the same loop: lecture, short design sketch, build by hand, review, explain it back.
 
@@ -64,6 +66,6 @@ The [templates README](templates/README.md) has clickable lecture links.
 - [Design Question Worksheet](templates/Design%20Question%20Worksheet.pdf)
 - [Weekly Review](templates/Weekly%20Review.pdf)
 - [Coding Problem Log](templates/Coding%20Problem%20Log.pdf)
-- Lecture and homework: [Step 1](templates/Step%201%20Lecture%20and%20Homework.pdf), [Step 2](templates/Step%202%20Lecture%20and%20Homework.pdf), [Step 3](templates/Step%203%20Lecture%20and%20Homework.pdf), [Step 4](templates/Step%204%20Lecture%20and%20Homework.pdf)
+- Lecture and homework: [Step 1](templates/Step%201%20Lecture%20and%20Homework.pdf), [Step 2](templates/Step%202%20Lecture%20and%20Homework.pdf), [Step 3](templates/Step%203%20Lecture%20and%20Homework.pdf), [Step 4](templates/Step%204%20Lecture%20and%20Homework.pdf), [Step 5](templates/Step%205%20Lecture%20and%20Homework.pdf)
 
 Steps 1–3 were originally separate repositories. Their commit histories were merged into this one.

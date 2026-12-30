@@ -36,6 +36,13 @@ GitHub's PDF preview does not make links clickable, so the lecture links are rep
 - [Read: Baeldung, Validation in Spring Boot (skip the testing and database parts)](https://www.baeldung.com/spring-boot-bean-validation)
 - [Read: Reflectoring, Validation with Spring Boot (the request body section only)](https://reflectoring.io/bean-validation-with-spring-boot/)
 
+### Step 5: Error handling
+
+[Sheet](Step%205%20Lecture%20and%20Homework.pdf)
+
+- [Read: Spring reference, Error Responses (stop at the internationalization section)](https://docs.spring.io/spring-framework/reference/web/webmvc/mvc-ann-rest-exceptions.html)
+- [Read: Baeldung, Returning Errors Using ProblemDetail (skip the reactive parts)](https://www.baeldung.com/spring-boot-return-errors-problemdetail)
+
 ## Other sheets
 
 - [Start Here](Start%20Here.pdf)
