@@ -27,7 +27,7 @@ public class EventController {
     }
 
     @GetMapping("/{id}")
-    public ResponseEntity<EventDto> getEventById(@Valid @PathVariable UUID id) {
+    public ResponseEntity<EventDto> getEventById(@PathVariable UUID id) {
         EventDto eventDto = this.eventService.getEventById(id);
         return ResponseEntity.ok(eventDto);
     }

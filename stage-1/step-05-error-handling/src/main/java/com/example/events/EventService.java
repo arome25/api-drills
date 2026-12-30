@@ -27,10 +27,7 @@ public class EventService {
 
     public EventDto getEventById(UUID id) {
         Optional<Event> optionalEvent = this.eventRepository.getEventById(id);
-        if (optionalEvent.isEmpty()) {
-            throw new EventNotFoundException(id);
-        }
-        return optionalEvent.map(DtoMapper::toDto).get();
+        return optionalEvent.map(DtoMapper::toDto).orElseThrow(() -> new EventNotFoundException(id));
     }
 
     public EventDto createEvent(EventCreationDto eventCreationDto) {
