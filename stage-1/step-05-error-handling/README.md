@@ -61,10 +61,7 @@ The list endpoint goes beyond the homework.
 - The worksheet says problem details must be enabled in the properties. Not here: extending `ResponseEntityExceptionHandler` already produces them for Spring's own errors.
 - An exception thrown in the service is not handled by the controller. It passes through it, and Spring calls the advice. A `@Valid` failure happens before the controller method runs, not in the service.
 - A service throws rather than returning a status code so that it does not depend on HTTP.
-- `date` is a `java.util.Date`, so `2027-05-01` comes back as `2027-05-01T00:00:00.000Z`. `LocalDate` would keep it a date.
 - A blank `name` breaks both `@NotBlank` and `@Size`, but `errors` keeps only one message per field. `min=1` adds nothing to `@NotBlank`.
-- `@Valid` on the `id` path variable does nothing.
-- `getEventById` in the service can be a single `map(...).orElseThrow(...)`.
 - Open questions from the worksheet: how do several handlers fit in one class, and how are a generic 500 and custom fields added? The code now does both.
 
 Scans: [lecture and homework](docs/lecture-and-homework.pdf), [daily worksheet](docs/daily-worksheet.pdf)
