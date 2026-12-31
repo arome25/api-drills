@@ -43,6 +43,16 @@ GitHub's PDF preview does not make links clickable, so the lecture links are rep
 - [Read: Spring reference, Error Responses (stop at the internationalization section)](https://docs.spring.io/spring-framework/reference/web/webmvc/mvc-ann-rest-exceptions.html)
 - [Read: Baeldung, Returning Errors Using ProblemDetail (skip the reactive parts)](https://www.baeldung.com/spring-boot-return-errors-problemdetail)
 
+### Step 6: Spring Boot configuration
+
+[Sheet](Step%206%20Lecture%20and%20Homework.pdf)
+
+- [Watch: Spring Boot Configuration Deep Dive](https://www.youtube.com/watch?v=9nV70HXMg3A)
+- [Read: Baeldung, Guide to @ConfigurationProperties (records and validation; skim the rest)](https://www.baeldung.com/configuration-properties-in-spring-boot)
+- [Read: Baeldung, Spring Profiles (@Profile and activating; skip XML)](https://www.baeldung.com/spring-profiles)
+- [Reference: Spring Boot, Externalized Configuration](https://docs.spring.io/spring-boot/reference/features/external-config.html)
+- [Reference: Spring Boot, Profiles](https://docs.spring.io/spring-boot/reference/features/profiles.html)
+
 ## Other sheets
 
 - [Start Here](Start%20Here.pdf)

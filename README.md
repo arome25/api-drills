@@ -6,7 +6,7 @@ Each drill is a small, self-contained Maven project. Drills are numbered as step
 
 ## Drills
 
-Each step has its own README covering what it was meant to teach, what was built and what to revisit.
+Each finished step has its own README covering what it was meant to teach, what was built and what to revisit.
 
 | Step | Project | Topic | New in this step | Base path |
 |---|---|---|---|---|
@@ -15,6 +15,7 @@ Each step has its own README covering what it was meant to teach, what was built
 | 3 | [Gym classes](stage-1/step-03-dtos/README.md) | Request and response objects (DTOs) | Separate request, response and model types | `/api/v1/classes` |
 | 4 | [Movies](stage-1/step-04-validation/README.md) | Validation | Bean Validation, `400` on bad input | `/api/v1/movies` |
 | 5 | [Events](stage-1/step-05-error-handling/README.md) | Error handling | Problem details, one exception handler | `/api/v1/events` |
+| 6 | Job postings (in progress) | Spring Boot configuration | Project skeleton only so far | not built yet |
 
 Every API can list, get by ID and create. Data is held in memory and is lost on restart.
 
@@ -66,6 +67,6 @@ The [templates README](templates/README.md) has clickable lecture links.
 - [Design Question Worksheet](templates/Design%20Question%20Worksheet.pdf)
 - [Weekly Review](templates/Weekly%20Review.pdf)
 - [Coding Problem Log](templates/Coding%20Problem%20Log.pdf)
-- Lecture and homework: [Step 1](templates/Step%201%20Lecture%20and%20Homework.pdf), [Step 2](templates/Step%202%20Lecture%20and%20Homework.pdf), [Step 3](templates/Step%203%20Lecture%20and%20Homework.pdf), [Step 4](templates/Step%204%20Lecture%20and%20Homework.pdf), [Step 5](templates/Step%205%20Lecture%20and%20Homework.pdf)
+- Lecture and homework: [Step 1](templates/Step%201%20Lecture%20and%20Homework.pdf), [Step 2](templates/Step%202%20Lecture%20and%20Homework.pdf), [Step 3](templates/Step%203%20Lecture%20and%20Homework.pdf), [Step 4](templates/Step%204%20Lecture%20and%20Homework.pdf), [Step 5](templates/Step%205%20Lecture%20and%20Homework.pdf), [Step 6](templates/Step%206%20Lecture%20and%20Homework.pdf)
 
 Steps 1–3 were originally separate repositories. Their commit histories were merged into this one.
