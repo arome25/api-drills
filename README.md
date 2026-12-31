@@ -10,9 +10,9 @@ Each step has its own README covering what it was meant to teach, what was built
 
 | Step | Project | Topic | New in this step | Base path |
 |---|---|---|---|---|
-| 1 | [Books](stage-1/step-01-books/README.md) | Requests, responses and controllers | Controller, repository, `201` and `404` | `/api/v1/books` |
-| 2 | [Pets](stage-1/step-02-pets/README.md) | Services and dependency injection | Service layer, constructor injection | `/api/v1/pets` |
-| 3 | [Gym classes](stage-1/step-03-gym-classes/README.md) | Request and response objects (DTOs) | Separate request, response and model types | `/api/v1/classes` |
+| 1 | [Books](stage-1/step-01-requests-responses-controllers/README.md) | Requests, responses and controllers | Controller, repository, `201` and `404` | `/api/v1/books` |
+| 2 | [Pets](stage-1/step-02-services/README.md) | Services and dependency injection | Service layer, constructor injection | `/api/v1/pets` |
+| 3 | [Gym classes](stage-1/step-03-dtos/README.md) | Request and response objects (DTOs) | Separate request, response and model types | `/api/v1/classes` |
 | 4 | [Movies](stage-1/step-04-validation/README.md) | Validation | Bean Validation, `400` on bad input | `/api/v1/movies` |
 | 5 | [Events](stage-1/step-05-error-handling/README.md) | Error handling | Problem details, one exception handler | `/api/v1/events` |
 
@@ -40,7 +40,7 @@ Each step follows the same loop: lecture, short design sketch, build by hand, re
 Requires JDK 21 or later. Each API starts on port 8080, so run one at a time.
 
 ```bash
-cd stage-1/step-01-books
+cd stage-1/step-01-requests-responses-controllers
 ./mvnw spring-boot:run   # start the API
 ./mvnw test              # run the tests
 ```
