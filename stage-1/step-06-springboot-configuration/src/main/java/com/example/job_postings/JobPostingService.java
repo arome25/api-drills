@@ -6,11 +6,8 @@ import com.example.job_postings.dto.JobPostingDto;
 import com.example.job_postings.exceptions.ClosingDateTooFarException;
 import com.example.job_postings.exceptions.JobPostingNotFoundException;
 import com.example.job_postings.model.JobPosting;
-import com.example.job_postings.utils.MyClock;
 import com.example.job_postings.utils.DtoMapper;
 import org.springframework.stereotype.Service;
-import org.springframework.web.bind.MethodArgumentNotValidException;
-
 
 import java.time.Clock;
 import java.time.Instant;

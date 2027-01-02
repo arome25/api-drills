@@ -3,7 +3,10 @@ package com.example.job_postings;
 import com.example.job_postings.model.JobPosting;
 import org.springframework.stereotype.Repository;
 
-import java.util.*;
+import java.util.List;
+import java.util.Map;
+import java.util.Optional;
+import java.util.UUID;
 import java.util.concurrent.ConcurrentHashMap;
 
 @Repository

@@ -1,7 +1,6 @@
 package com.example.job_postings;
 
 import com.example.job_postings.config.JobPostingConfiguration;
-import com.example.job_postings.dto.ConfigDto;
 import com.example.job_postings.dto.JobPostingCreationDto;
 import com.example.job_postings.dto.JobPostingDto;
 import com.example.job_postings.exceptions.UserNotAuthorizedException;
@@ -33,15 +32,6 @@ public class JobPostingController {
     @GetMapping("/{id}")
     public ResponseEntity<JobPostingDto> getJobById(@PathVariable UUID id) {
         return ResponseEntity.ok().body(this.jobPostingService.getJobPostingById(id));
-    }
-
-    @GetMapping("/info")
-    public ResponseEntity<ConfigDto> getInfo() {
-        return ResponseEntity.ok(new ConfigDto(
-                configuration.boardName(),
-                configuration.environment(),
-                configuration.maxOpenDays()
-        ));
     }
 
     @PostMapping("")
