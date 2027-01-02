@@ -24,10 +24,10 @@ public class JobPostingService {
     private final JobPostingConfiguration config;
     private final Clock clock;
 
-    public JobPostingService(JobPostingRepository jobPostingRepository, JobPostingConfiguration jobPostingConfiguration, MyClock clock) {
+    public JobPostingService(JobPostingRepository jobPostingRepository, JobPostingConfiguration jobPostingConfiguration, Clock clock) {
         this.repo = jobPostingRepository;
         this.config = jobPostingConfiguration;
-        this.clock = clock.clock();
+        this.clock = clock;
     }
 
     public List<JobPostingDto> getAllJobPosting() {
@@ -48,7 +48,7 @@ public class JobPostingService {
         }
 
         UUID id = UUID.randomUUID();
-        Instant createdAt = Instant.now();
+        Instant createdAt = Instant.now(this.clock);
         JobPosting jobPosting = DtoMapper.toJobPosting(jobPostingCreationDto, id, createdAt);
         this.repo.addJob(jobPosting);
         return DtoMapper.toDto(jobPosting);

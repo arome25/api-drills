@@ -21,7 +21,7 @@ public class JobPostingsApplication {
 	}
 
 	@Bean
-	@Profile("!e3")
+	@Profile("e1")
 	CommandLineRunner initialData(JobPostingRepository repository) {
 		return args -> {
 			repository.addJob(new JobPosting(
